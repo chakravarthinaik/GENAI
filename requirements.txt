@@ -1,0 +1,13 @@
+streamlit
+google-genai
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+pillow
+pydub
+google-generativeai
+python-dotenv
+imageio[ffmpeg]
+
+
